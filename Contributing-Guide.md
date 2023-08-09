@@ -1,7 +1,7 @@
 # Requirements
 
 You will need the following tools and packages:
-* NodeJs : 14.19.0
+* NodeJs : 16.17.0
 * Npm : 8.5.0
 * python 3.7 : This is needed for bundled libs
 
